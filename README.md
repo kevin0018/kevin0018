@@ -7,9 +7,11 @@
 
 [Español](https://github.com/kevin0018/kevin0018/blob/main/README.es.md) · [Portfolio][portfolio] · [CV][cv] · [Contact][email]
 
-I build APIs with **Python and Django REST Framework**. I’ve written reversible **PostgreSQL** migrations and regression tests to catch changes that break existing features.
+I'm a **Full-Stack Developer** working across backend architecture, API design, data modelling and frontend development.
 
-On the frontend, I work with **React, Vue and TypeScript**. I’m helping my team migrate an application to React by integrating new components into existing screens.
+I build backend services with **Python, Django, Django REST Framework and PostgreSQL**, and modern web interfaces with **React, Vue and TypeScript**. My experience ranges from developing applications from scratch to evolving existing systems, integrating external services and automating complex workflows.
+
+I particularly enjoy solving problems that span the entire application, from how data is structured and processed to how people interact with it.
 
 ### Selected projects
 

@@ -7,9 +7,11 @@
 
 [English](https://github.com/kevin0018) · [Portfolio][portfolio] · [CV][cv] · [Contacto][email]
 
-Desarrollo APIs con **Python y Django REST Framework**. He escrito migraciones reversibles para **PostgreSQL** y pruebas de regresión para proteger el comportamiento de la aplicación.
+Soy un **desarrollador full stack** con experiencia en arquitectura backend, diseño de APIs, modelado de datos y desarrollo frontend.
 
-En el frontend trabajo con **React, Vue y TypeScript**. Como parte de la migración gradual de una aplicación a React, integro nuevos componentes en las vistas existentes.
+Desarrollo servicios backend con **Python, Django, Django REST Framework y PostgreSQL**, e interfaces web modernas con **React, Vue y TypeScript**. Mi experiencia abarca desde la creación de aplicaciones desde cero hasta la evolución de sistemas existentes, la integración de servicios externos y la automatización de procesos complejos.
+
+Disfruto especialmente resolviendo problemas que abarcan toda la aplicación, desde cómo se estructuran y procesan los datos hasta cómo interactúan las personas con ellos.
 
 ### Proyectos destacados
 
