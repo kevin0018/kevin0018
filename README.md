@@ -1,87 +1,27 @@
-![Header](https://github.com/user-attachments/assets/423670da-b679-40b6-b86d-9641e231363d)
+<p><a href="https://kevin0018.github.io/portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/desk-en-dark.png">
+    <img width="100%" src="./assets/desk-en-light.png" alt="Kevin Hernández · Full-stack developer">
+  </picture>
+</a></p>
 
-<div align="center">
+[Español](https://github.com/kevin0018/kevin0018/blob/main/README.es.md) · [Portfolio][portfolio] · [CV][cv] · [Contact][email]
 
-# Kevin Hernández
+I build APIs with **Python and Django REST Framework**. I’ve written reversible **PostgreSQL** migrations and regression tests to catch changes that break existing features.
 
-**Full-Stack Developer**<br>
-Vue · TypeScript · Python · Django REST Framework · PostgreSQL
+On the frontend, I work with **React, Vue and TypeScript**. I’m helping my team migrate an application to React by integrating new components into existing screens.
 
-[English](README.md) | [Español](README.es.md)
+### Selected projects
 
-</div>
+<a href="https://github.com/kevin0018/wikiLoL"><img src="./assets/wikiLoL.png" alt="wikiLoL" height="32" align="middle"></a> &nbsp; React · TypeScript · Express<br>Compare players across regions and share the result. The React view restores both selections from the URL. [View&nbsp;component&nbsp;↗][compare]
 
----
+<a href="https://github.com/kevin0018/Huellas"><img src="./assets/Huellas.png" alt="Huellas" height="32" align="middle"></a> &nbsp; React · Prisma · MySQL<br>Choose which parts of your pet’s health record to share. Links expire automatically and you can revoke them at any time. [View&nbsp;service&nbsp;↗][share]
 
-## Professional Profile
+<a href="https://github.com/kevin0018/PokeShop"><img src="./assets/PokeShop.png" alt="PokeShop" height="32" align="middle"></a> &nbsp; Vue · FastAPI · PostgreSQL<br>If a checkout response gets lost, players can retry without spending their game credits twice. [View&nbsp;test&nbsp;↗][checkout]
 
-Full-Stack Developer with around 2 years of experience building maintainable web applications, REST APIs and structured backend systems.
-
-The main stack is focused on **Vue**, **TypeScript**, **Python**, **Django**, **Django REST Framework** and **PostgreSQL**, with attention to clean code, practical architecture and scalable data modelling.
-
-Experience includes frontend development, backend design, API development, relational databases and Docker-based development environments.
-
-## Personal Projects
-
-- [Portfolio](https://kevin0018.github.io/portfolio)
-- [wikiLoL](https://wiki-lol-k.vercel.app/)
-- [Huellas](https://github.com/kevin0018/Huellas)
-- [GitHub](https://github.com/kevin0018)
-
-## Main Stack
-
-### Frontend
-
-<p>
-  <img src="./assets/icons/vue.svg" height="40" alt="Vue" title="Vue" />
-  <img src="./assets/icons/typescript.svg" height="40" alt="TypeScript" title="TypeScript" />
-  <img src="./assets/icons/javascript.svg" height="40" alt="JavaScript" title="JavaScript" />
-</p>
-
-### Backend
-
-<p>
-  <img src="./assets/icons/python.svg" height="40" alt="Python" title="Python" />
-  <img src="./assets/icons/django.svg" height="40" alt="Django" title="Django" />
-  <img src="./assets/icons/django-rest-framework.svg" height="40" alt="Django REST Framework" title="Django REST Framework" />
-  <img src="./assets/icons/postgresql.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />
-</p>
-
-### Tools
-
-<p>
-  <img src="./assets/icons/docker.svg" height="40" alt="Docker" title="Docker" />
-  <img src="./assets/icons/git.svg" height="40" alt="Git" title="Git" />
-  <img src="./assets/icons/linux.svg" height="40" alt="Linux" title="Linux" />
-  <img src="./assets/icons/vscode.svg" height="40" alt="Visual Studio Code" title="Visual Studio Code" />
-</p>
-
-## Practices & Architecture
-
-- REST API design
-- Database modelling with PostgreSQL
-- Test-Driven Development
-- SOLID principles
-- Domain-Driven Design
-- CQRS
-- Clean Architecture
-- Docker-based development environments
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/kevin-hernandez-deras)
-- [akevin.2215@gmail.com](mailto:akevin.2215@gmail.com)
-
-## CV
-
-[Download CV](https://github.com/user-attachments/files/22214670/CV_Kevin_Hernandez_Deras.pdf)
-
----
-
-<div align="center">
-
-## Thank you for visiting my profile
-
-> Veni, vidi, vici.
-
-</div>
+[portfolio]: https://kevin0018.github.io/portfolio/
+[cv]: https://kevin0018.github.io/portfolio/assets/files/CV_Kevin_Hernandez_Deras.pdf
+[email]: mailto:akevin.2215@gmail.com
+[checkout]: https://github.com/kevin0018/PokeShop/blob/671297f0c346925a0cc3a5b56a5553c750d43c16/backend/tests/test_adventure.py#L345-L355
+[compare]: https://github.com/kevin0018/wikiLoL/blob/3e4fc58e83da5060087789412b69f8fdae8b26b9/frontend/src/pages/ComparePage.tsx#L27-L61
+[share]: https://github.com/kevin0018/Huellas/blob/ed230d8cb918e0131ab87b267abcecb4e36b5c77/backend/src/contexts/health/app/HealthShareService.ts#L37-L79
